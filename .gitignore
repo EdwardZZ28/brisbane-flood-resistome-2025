@@ -1,0 +1,31 @@
+# Raw sequencing data — too big, available from BPA/PRJEB (TBD)
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+
+# Intermediate large files
+*.fa
+*.fasta
+*.bam
+*.bam.bai
+*.sam
+
+# Tool databases
+genomad_db/
+CheckM2_database/
+gtdbtk_release*/
+card_database/
+SARG_*/
+
+# HPC tmp / logs
+*.out
+*.err
+slurm-*.out
+gtdb_tmp_*/
+coverm_work_*/
+__pycache__/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,13 @@
+matrix	n	rho	p	x	y
+soil	4	0.8	0.2	discharge_m3s	total_arg_copies_16S
+water	4	0.2	0.8	discharge_m3s	total_arg_copies_16S
+soil	4	0.2	0.8	discharge_m3s	n_arg_hits
+water	4	-1	0	discharge_m3s	n_arg_hits
+soil	4	0.774596669241483	0.225403330758517	discharge_m3s	n_plasmid_borne
+water	4	-0.4	0.6	discharge_m3s	n_plasmid_borne
+soil	4	0.774596669241483	0.225403330758517	discharge_m3s	pct_plasmid
+water	4	-0.4	0.6	discharge_m3s	pct_plasmid
+soil	4	0.6	0.4	rainfall_mm	total_arg_copies_16S
+water	4	-0.4	0.6	rainfall_mm	total_arg_copies_16S
+soil	4	0.774596669241483	0.225403330758517	rainfall_mm	n_plasmid_borne
+water	4	-0.8	0.2	rainfall_mm	n_plasmid_borne

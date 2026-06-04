@@ -1,0 +1,126 @@
+mag_id	T0	T3	log2fc_T3_T0	phylum	class	family	genus	species
+314w_S8_L001_314w_S8_L001_bin.93	0	19977.725	20.9299615944214	Bacteroidota	Bacteroidia	CAIODY01	JAHEYX01	""
+35w_S7_L001_35w_S7_L001_bin.1	3263.162	0	-18.3159155075323	Pseudomonadota	Alphaproteobacteria	UBA1172	JAGWAQ01	""
+314w_S8_L001_314w_S8_L001_bin.23	1199.5348	7906.2607	2.72051031223602	Pseudomonadota	Alphaproteobacteria	Sphingomonadaceae	Aquisediminimonas	Aquisediminimonas sp018970965
+35w_S7_L001_35w_S7_L001_bin.116	6646.067	0	-19.342143482314	Pseudomonadota	Alphaproteobacteria	UBA1172	UBA12202	UBA12202 sp023259875
+35w_S7_L001_35w_S7_L001_bin.10	1997.8685	0	-17.6081093234443	Pseudomonadota	Alphaproteobacteria	RS24	""	""
+314w_S8_L001_314w_S8_L001_bin.38	46.340816	15117.429	8.3494033047504	Pseudomonadota	Alphaproteobacteria	Rhodobacteraceae	Tabrizicola_A	""
+35w_S7_L001_35w_S7_L001_bin.65	2993.5422	0	-18.1914989018596	Pseudomonadota	Gammaproteobacteria	Pseudohongiellaceae	RFVC01	RFVC01 sp023257855
+35w_S7_L001_35w_S7_L001_bin.81	2577.9148	0	-17.9758506542537	Verrucomicrobiota	Verrucomicrobiae	Opitutaceae	Cephaloticoccus	Cephaloticoccus sp029979145
+35w_S7_L001_35w_S7_L001_bin.4	35730.652	0	-21.7687312130338	Actinomycetota	Actinomycetes	Microbacteriaceae	Pontimonas	Pontimonas sp023263045
+314w_S8_L001_314w_S8_L001_bin.19	0	25355.338	21.2738586447316	Pseudomonadota	Alphaproteobacteria	Sphingomonadaceae	Novosphingobium	""
+35w_S7_L001_35w_S7_L001_bin.76	4826.299	0	-18.8805607601721	Pseudomonadota	Alphaproteobacteria	RS24	""	""
+35w_S7_L001_35w_S7_L001_bin.69	11738.935	0	-20.1628713260123	Bacillota_I	Bacilli_A	Acholeplasmataceae	UBA8290	""
+35w_S7_L001_35w_S7_L001_bin.115	1900.9612	0	-17.5363771495417	Pseudomonadota	Gammaproteobacteria	Azotimanducaceae_A	UBA9926	""
+314w_S8_L001_314w_S8_L001_bin.37	0	17872.326	20.7692967831865	Bacteroidota	Bacteroidia	Spirosomataceae	Sandaracinomonas	Sandaracinomonas limnophila
+35w_S7_L001_35w_S7_L001_bin.34	2810.257	0	-18.1003476800704	Bacteroidota	Bacteroidia	UBA955	VMCP01	VMCP01 sp030834125
+35w_S7_L001_35w_S7_L001_bin.43	9295.99	0	-19.8262505431793	Actinomycetota	Acidimicrobiia	Ilumatobacteraceae	Casp-actino8	""
+314w_S8_L001_314w_S8_L001_bin.47	2286.2507	15372.872	2.74932582961851	Actinomycetota	Actinomycetes	Nanopelagicaceae	Planktophila	""
+38w_S5_L001_38w_S5_L001_bin.38	55.80395	49410.54	9.78997764876349	Actinomycetota	Actinomycetes	Microbacteriaceae	Rhodoluna	""
+38w_S5_L001_38w_S5_L001_bin.41	0	23277.408	21.1504996084473	Pseudomonadota	Alphaproteobacteria	Sphingomonadaceae	Novosphingobium	""
+38w_S5_L001_38w_S5_L001_bin.19	0	11992.637	20.193718692822	Pseudomonadota	Alphaproteobacteria	Rhodobacteraceae	Tabrizicola_A	""
+35_S3_L001_35_S3_L001_bin.22	55.01109	0	-12.4257690052326	Thermoproteota	Nitrososphaeria	Nitrosopumilaceae	JACEMX01	""
+35w_S7_L001_35w_S7_L001_bin.106	6319.043	0	-19.2693488406599	Pseudomonadota	Gammaproteobacteria	Burkholderiaceae	UBA2463	""
+35w_S7_L001_35w_S7_L001_bin.5	2163.0186	0	-17.7226932154674	Pseudomonadota	Alphaproteobacteria	Rhodobacteraceae	CAJXSO01	CAJXSO01 sp009924775
+35w_S7_L001_35w_S7_L001_bin.152	16953.686	0	-20.693168392515	Pseudomonadota	Alphaproteobacteria	Rhodobacteraceae	RFZI01	""
+314w_S8_L001_314w_S8_L001_bin.80	0	9695.66	19.8869810707863	Pseudomonadota	Gammaproteobacteria	Burkholderiaceae	Limnohabitans	""
+314w_S8_L001_314w_S8_L001_bin.66	0	33627.88	21.6812268283541	Bacteroidota	Bacteroidia	Chitinophagaceae	Sediminibacterium	""
+38w_S5_L001_38w_S5_L001_bin.32	70.09357	28376.002	8.66096821530126	Pseudomonadota	Gammaproteobacteria	Methylophilaceae	""	""
+35w_S7_L001_35w_S7_L001_bin.142	14381.444	0	-20.455778112455	Pseudomonadota	Gammaproteobacteria	Burkholderiaceae	UBA2463	""
+38w_S5_L001_38w_S5_L001_bin.42	0	2387.4636	17.8651252547644	Patescibacteria	Saccharimonadia	UBA1020	JAGQNA01	""
+310w_S6_L001_310w_S6_L001_bin.15	1524.5103	2921.6367	0.938426369935795	Actinomycetota	Actinomycetes	Propionibacteriaceae	Cutibacterium	Cutibacterium acnes
+314w_S8_L001_314w_S8_L001_bin.39	59.046825	50873.863	9.75060541792022	Pseudomonadota	Gammaproteobacteria	Burkholderiaceae	Telluria	""
+35w_S7_L001_35w_S7_L001_bin.146	3167.0964	0	-18.2728058104401	Bacillota_I	Bacilli_A	CAG-826	UBA970	UBA970 sp023268805
+35w_S7_L001_35w_S7_L001_bin.2	2772.24	0	-18.0806978392341	Verrucomicrobiota	Verrucomicrobiae	AAA164-E04	UBA7971	UBA7971 sp023257935
+314_S2_L001_314_S2_L001_bin.13	0	249.00621	14.6039520388124	Thermoproteota	Nitrososphaeria	Nitrososphaeraceae	TA-21	""
+314w_S8_L001_314w_S8_L001_bin.43	0	13477.398	20.3621116307465	Bacteroidota	Bacteroidia	UA16	""	""
+314w_S8_L001_314w_S8_L001_bin.54	238.69171	15380.322	6.00973393387305	Bacteroidota	Bacteroidia	Chitinophagaceae	Sediminibacterium	Sediminibacterium sp018971025
+35w_S7_L001_35w_S7_L001_bin.71	19130.781	0	-20.8674650952918	Pseudomonadota	Gammaproteobacteria	Litorivicinaceae	HIMB30	HIMB30 sp010024125
+35w_S7_L001_35w_S7_L001_bin.22	4559.3145	0	-18.7984605679739	Pseudomonadota	Alphaproteobacteria	Rhodobacteraceae	Pararhodobacter	""
+35w_S7_L001_35w_S7_L001_bin.30	7343.0186	0	-19.4860156935023	Pseudomonadota	Alphaproteobacteria	Rhodobacteraceae	HIMB11	""
+35w_S7_L001_35w_S7_L001_bin.26	6172.7656	0	-19.2355598202037	Pseudomonadota	Alphaproteobacteria	Bin95	VMCJ01	VMCJ01 sp030833925
+35w_S7_L001_35w_S7_L001_bin.134	9505.432	0	-19.8583941877264	Bacteroidota	Bacteroidia	Flavobacteriaceae	CAJXUB01	""
+35w_S7_L001_35w_S7_L001_bin.53	8494.1	0	-19.6961032663605	Bacteroidota	Bacteroidia	Spirosomataceae	""	""
+314w_S8_L001_314w_S8_L001_bin.97	52.864964	51342.625	9.92335684830991	Actinomycetota	Actinomycetes	Microbacteriaceae	Rhodoluna	""
+35w_S7_L001_35w_S7_L001_bin.121	101518.74	0	-23.2752428747138	Bacteroidota	Bacteroidia	Flavobacteriaceae	MAG-120531	MAG-120531 sp023260435
+35w_S7_L001_35w_S7_L001_bin.104	5440.0435	0	-19.0532613141119	Pseudomonadota	Gammaproteobacteria	JAHEIH01	JAHEIH01	""
+35w_S7_L001_35w_S7_L001_bin.57	1930.2655	0	-17.5584472463438	""	""	""	""	""
+35w_S7_L001_35w_S7_L001_bin.157	110168.02	0	-23.3932022887368	Actinomycetota	Actinomycetes	Microbacteriaceae	Aquiluna	Aquiluna sp029979375
+35w_S7_L001_35w_S7_L001_bin.163	15073.78	0	-20.5236107683941	Cyanobacteriota	Cyanobacteriia	Cyanobiaceae	Vulcanococcus	""
+35w_S7_L001_35w_S7_L001_bin.47	10380.935	0	-19.9855063506652	Pseudomonadota	Gammaproteobacteria	Burkholderiaceae	RFXW01	""
+35w_S7_L001_35w_S7_L001_bin.130	19722.7	5816.1504	-1.76171883688285	Pseudomonadota	Alphaproteobacteria	Sphingomonadaceae	Novosphingobium	""
+35w_S7_L001_35w_S7_L001_bin.16	6416.13	0	-19.2913460961396	Actinomycetota	Acidimicrobiia	Ilumatobacteraceae	Casp-actino5	Casp-actino5 sp023257035
+35w_S7_L001_35w_S7_L001_bin.23	4003.2434	0	-18.610813413508	Pseudomonadota	Gammaproteobacteria	Pseudohongiellaceae	UBA9145	UBA9145 sp023254735
+35w_S7_L001_35w_S7_L001_bin.88	8354.348	0	-19.6721694414662	Pseudomonadota	Alphaproteobacteria	Sphingomonadaceae	Alteraurantiacibacter	""
+35w_S7_L001_35w_S7_L001_bin.158	17870.834	0	-20.7691763405732	Cyanobacteriota	Cyanobacteriia	Cyanobiaceae	Vulcanococcus	Vulcanococcus sp014217875
+35w_S7_L001_35w_S7_L001_bin.58	2116.028	0	-17.6910060101682	Bacteroidota	Rhodothermia	Balneolaceae	UBA1275	""
+314w_S8_L001_314w_S8_L001_bin.28	108.69523	16633.836	7.25755661752937	Actinomycetota	Actinomycetes	Microbacteriaceae	Rhodoluna	""
+38w_S5_L001_38w_S5_L001_bin.6	154.17033	117147.14	9.56948741984708	Bacteroidota	Bacteroidia	Spirosomataceae	Aquirufa	Aquirufa sp028868395
+35w_S7_L001_35w_S7_L001_bin.171	1906.2367	0	-17.5403753144796	Pseudomonadota	Alphaproteobacteria	UBA6615	JABJAG01	""
+35w_S7_L001_35w_S7_L001_bin.50	6174.0313	0	-19.2358556080387	Cyanobacteriota	Cyanobacteriia	Cyanobiaceae	NIES-981	""
+35w_S7_L001_35w_S7_L001_bin.7	9320.579	0	-19.830061601047	Bacteroidota	Bacteroidia	Crocinitomicaceae	UBA952	UBA952 sp030830785
+38w_S5_L001_38w_S5_L001_bin.3	0	34079.887	21.7004895446234	Bacteroidota	Bacteroidia	Chitinophagaceae	Sediminibacterium	""
+35w_S7_L001_35w_S7_L001_bin.18	3583.633	0	-18.4510673987233	Bacteroidota	Bacteroidia	Schleiferiaceae	TMED14	""
+35w_S7_L001_35w_S7_L001_bin.8	7543.549	0	-19.5248858122857	Cyanobacteriota	Cyanobacteriia	""	""	""
+35w_S7_L001_35w_S7_L001_bin.17	4724.852	0	-18.8499126673	Pseudomonadota	Gammaproteobacteria	Azotimanducaceae_A	RGAU01	""
+35w_S7_L001_35w_S7_L001_bin.94	3123.3135	0	-18.2527224794901	Verrucomicrobiota	Verrucomicrobiae	Akkermansiaceae	SW10	SW10 sp023261045
+35w_S7_L001_35w_S7_L001_bin.13	10949.845	0	-20.0624803348432	Bacteroidota	Bacteroidia	UBA955	JALRLA01	""
+35w_S7_L001_35w_S7_L001_bin.149	40149.523	0	-21.9369517764316	Pseudomonadota	Gammaproteobacteria	Burkholderiaceae	RS62	RS62 sp030441535
+35w_S7_L001_35w_S7_L001_bin.56	3536.7214	0	-18.4320571309644	Pseudomonadota	Gammaproteobacteria	Burkholderiaceae	UBA2463	""
+35w_S7_L001_35w_S7_L001_bin.44	13735.242	0	-20.3894519490365	Actinomycetota	Actinomycetes	UBA5976	ATZT02	ATZT02 sp023254955
+35w_S7_L001_35w_S7_L001_bin.124	3421.309	0	-18.3841931001042	Pseudomonadota	Gammaproteobacteria	Pseudohongiellaceae	CAILUG01	""
+314w_S8_L001_314w_S8_L001_bin.52	58.795147	22887.53	8.60440425762794	Actinomycetota	Actinomycetes	Microbacteriaceae	Rhodoluna	""
+35w_S7_L001_35w_S7_L001_bin.143	2113.0432	0	-17.6889695646675	Bacteroidota	Bacteroidia	Crocinitomicaceae	UBA952	UBA952 sp030833845
+35w_S7_L001_35w_S7_L001_bin.100	8644.635	0	-19.7214471939718	Pseudomonadota	Gammaproteobacteria	Methylophilaceae	BACL14	BACL14 sp030831475
+314w_S8_L001_314w_S8_L001_bin.71	0	20461.223	20.9644616542602	Actinomycetota	Actinomycetes	Microbacteriaceae	Rhodoluna	""
+314w_S8_L001_314w_S8_L001_bin.59	0	29207.418	21.4779038896611	Pseudomonadota	Gammaproteobacteria	Burkholderiaceae	Aquabacterium	Aquabacterium commune
+35w_S7_L001_35w_S7_L001_bin.52	9070.047	0	-19.7907520917131	Pseudomonadota	Gammaproteobacteria	Pseudohongiellaceae	""	""
+35w_S7_L001_35w_S7_L001_bin.87	44436.42	0	-22.083311485327	Pseudomonadota	Alphaproteobacteria	HIMB59	HIMB59	""
+314w_S8_L001_314w_S8_L001_bin.25	0	23256.35	21.1491938784787	Bacteroidota	Bacteroidia	Spirosomataceae	Sandaracinomonas	""
+314w_S8_L001_314w_S8_L001_bin.82	57.755463	26433.113	8.83792398277171	Bacteroidota	Bacteroidia	UBA955	UBA955	""
+314w_S8_L001_314w_S8_L001_bin.50	0	9708.758	19.8889287100341	Pseudomonadota	Alphaproteobacteria	Sphingomonadaceae	Novosphingobium	""
+35w_S7_L001_35w_S7_L001_bin.122	3635.9038	0	-18.4719584710572	Actinomycetota	Actinomycetes	Microbacteriaceae	Pontimonas	""
+35w_S7_L001_35w_S7_L001_bin.129	2354.8076	0	-17.8452557900003	Actinomycetota	Actinomycetes	UBA5976	UBA5976	""
+35w_S7_L001_35w_S7_L001_bin.66	5602.947	0	-19.0958288950569	Bacteroidota	Bacteroidia	Flavobacteriaceae	Robiginitalea	""
+35w_S7_L001_35w_S7_L001_bin.135	10082.545	0	-19.9434298449426	Pseudomonadota	Gammaproteobacteria	UBA3031	UBA3031	""
+314w_S8_L001_314w_S8_L001_bin.22	0	14843.939	20.5014435187508	Actinomycetota	Actinomycetes	Microbacteriaceae	Rhodoluna	""
+314w_S8_L001_314w_S8_L001_bin.60	0	22433.174	21.0972029697309	Bacteroidota	Bacteroidia	Chitinophagaceae	Sediminibacterium	""
+35w_S7_L001_35w_S7_L001_bin.48	2116.7322	3713.4082	0.810902225779434	Actinomycetota	Actinomycetes	Propionibacteriaceae	Cutibacterium	Cutibacterium acnes
+314w_S8_L001_314w_S8_L001_bin.99	0	8294.269	19.6617570513584	Pseudomonadota	Alphaproteobacteria	Sphingomonadaceae	Aquisediminimonas	Aquisediminimonas godavariana
+314w_S8_L001_314w_S8_L001_bin.20	0	12822.999	20.2903034085046	Bacteroidota	Bacteroidia	Crocinitomicaceae	UBA952	UBA952 sp024643555
+314w_S8_L001_314w_S8_L001_bin.81	0	7848.356	19.5820327960746	Actinomycetota	Actinomycetes	Microbacteriaceae	CAIOLM01	CAIOLM01 sp024644865
+35w_S7_L001_35w_S7_L001_bin.54	2715.2568	0	-18.050734437522	Bacteroidota	Bacteroidia	Flavobacteriaceae	RFYP01	RFYP01 sp009921175
+35w_S7_L001_35w_S7_L001_bin.86	10904.398	0	-20.0564800175561	Actinomycetota	Actinomycetes	Nanopelagicaceae	MAG-120802	MAG-120802 sp030830475
+38w_S5_L001_38w_S5_L001_bin.4	0	5489.4854	19.0663140157665	Pseudomonadota	Gammaproteobacteria	Burkholderiaceae	JAAFJR01	""
+35w_S7_L001_35w_S7_L001_bin.70	3719.3413	0	-18.5046914941888	Bacteroidota	Bacteroidia	Crocinitomicaceae	M0103	M0103 sp937899625
+314w_S8_L001_314w_S8_L001_bin.10	0	9306.209	19.8278356123698	Actinomycetota	Actinomycetes	Microbacteriaceae	Rhodoluna	""
+35w_S7_L001_35w_S7_L001_bin.154	4286.565	0	-18.7094658601508	Bacteroidota	Bacteroidia	Flavobacteriaceae	MS024-2A	MS024-2A sp023263685
+35w_S7_L001_35w_S7_L001_bin.9	10130.021	0	-19.9502071584166	Bacteroidota	Bacteroidia	Flavobacteriaceae	JALRKI01	JALRKI01 sp023254815
+35w_S7_L001_35w_S7_L001_bin.3	18240.266	0	-20.7986961289156	Bacteroidota	Bacteroidia	Spirosomataceae	""	""
+35w_S7_L001_35w_S7_L001_bin.139	10870.437	0	-20.0519798354874	Actinomycetota	Acidimicrobiia	Ilumatobacteraceae	Casp-actino5	Casp-actino5 sp009924875
+35w_S7_L001_35w_S7_L001_bin.107	13893.585	0	-20.4059885176432	Pseudomonadota	Gammaproteobacteria	D2472	VMDH01	VMDH01 sp023257795
+314w_S8_L001_314w_S8_L001_bin.36	107.81799	110986.59	10.0074380659171	Pseudomonadota	Alphaproteobacteria	Caulobacteraceae	Caulobacter	""
+35w_S7_L001_35w_S7_L001_bin.82	9405.864	0	-19.8432024805863	Bacteroidota	Bacteroidia	Schleiferiaceae	TMED14	""
+38w_S5_L001_38w_S5_L001_bin.18	0	17393.826	20.7301447059873	Bacteroidota	Bacteroidia	Spirosomataceae	Sandaracinomonas	""
+314w_S8_L001_314w_S8_L001_bin.58	155.9936	10089.519	6.01513569614833	Pseudomonadota	Gammaproteobacteria	Burkholderiaceae	Limnohabitans	""
+314w_S8_L001_314w_S8_L001_bin.6	0	6837.025	19.383011285193	Actinomycetota	Actinomycetes	Microbacteriaceae	MWH-TA3	""
+35w_S7_L001_35w_S7_L001_bin.93	55878.793	0	-22.4138696859116	Pseudomonadota	Gammaproteobacteria	Methylophilaceae	BACL14	BACL14 sp024919195
+35w_S7_L001_35w_S7_L001_bin.32	2900.54	0	-18.1459669633108	Actinomycetota	Actinomycetes	Microbacteriaceae	Aquiluna	""
+35w_S7_L001_35w_S7_L001_bin.105	11421.338	0	-20.1233015035754	Bacteroidota	Bacteroidia	Flavobacteriaceae	MS024-2A	MS024-2A sp023257625
+35w_S7_L001_35w_S7_L001_bin.49	2001.7391	0	-17.6109016319925	Bacteroidota	Bacteroidia	Flavobacteriaceae	MS024-2A	""
+314w_S8_L001_314w_S8_L001_bin.9	0	37468.316	21.837240092082	Pseudomonadota	Gammaproteobacteria	Rhodocyclaceae	Azonexus	""
+314w_S8_L001_314w_S8_L001_bin.8	70.200134	28756.723	8.6780047863208	Pseudomonadota	Gammaproteobacteria	Methylophilaceae	""	""
+35w_S7_L001_35w_S7_L001_bin.19	3251.5532	0	-18.3107739398698	Bacteroidota	Bacteroidia	Flavobacteriaceae	MS024-2A	""
+35w_S7_L001_35w_S7_L001_bin.141	14699.65	0	-20.4873513555432	Pseudomonadota	Gammaproteobacteria	Burkholderiaceae	UBA2463	UBA2463 sp023261135
+35w_S7_L001_35w_S7_L001_bin.111	29787.14	0	-21.5062586641248	Pseudomonadota	Alphaproteobacteria	Rhodobacteraceae	UBA9554	UBA9554 sp009922885
+35w_S7_L001_35w_S7_L001_bin.161	3951.5415	0	-18.592059685164	Pseudomonadota	Alphaproteobacteria	Aestuariivirgaceae	CABJBCQ01	""
+35w_S7_L001_35w_S7_L001_bin.51	17666.188	0	-20.7525601555216	Pseudomonadota	Alphaproteobacteria	Rhodobacteraceae	HIMB11	HIMB11 sp009920225
+35w_S7_L001_35w_S7_L001_bin.140	5912	0	-19.1732891842014	Bacteroidota	Bacteroidia	Schleiferiaceae	UBA10364	""
+35w_S7_L001_35w_S7_L001_bin.68	2711.2175	0	-18.0485866497117	Bacteroidota	Bacteroidia	Flavobacteriaceae	RFYP01	RFYP01 sp017852395
+35w_S7_L001_35w_S7_L001_bin.38	1900.6683	0	-17.5361548432095	Cyanobacteriota	Vampirovibrionia	LMEP-6097	CAIYXB01	""
+35w_S7_L001_35w_S7_L001_bin.20	4639.211	0	-18.8235230483697	Bacteroidota	Bacteroidia	Flavobacteriaceae	UBA8316	""
+35w_S7_L001_35w_S7_L001_bin.123	4010.85	0	-18.6135520838626	Bacteroidota	Bacteroidia	Flavobacteriaceae	MS024-2A	MS024-2A sp011525195
+314w_S8_L001_314w_S8_L001_bin.48	1641.389	3470.307	1.08014147395214	Actinomycetota	Actinomycetes	Propionibacteriaceae	Cutibacterium	Cutibacterium acnes
+35w_S7_L001_35w_S7_L001_bin.147	8795.058	0	-19.7463352065267	Pseudomonadota	Gammaproteobacteria	Burkholderiaceae	Limnohabitans	""
+35w_S7_L001_35w_S7_L001_bin.120	27868.39	0	-21.4101987451305	Pseudomonadota	Gammaproteobacteria	D2472	VMDH01	VMDH01 sp008080945
+35w_S7_L001_35w_S7_L001_bin.72	26530.94	0	-21.3392449047381	Actinomycetota	Actinomycetes	Microbacteriaceae	Pontimonas	""
